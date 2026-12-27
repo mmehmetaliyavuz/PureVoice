@@ -8,7 +8,7 @@ PureVoice, oynatılan bir sekmenin sesindeki stereo merkez bileşenine ve insan 
 
 ## Kurulum — Chrome 116 ve üzeri
 
-1. Bu deponun ZIP dosyasını indirin (GitHub → **Code → Download ZIP**).
+1. [PureVoice-v0.1.0.zip](https://github.com/mmehmetaliyavuz/PureVoice/releases/download/v0.1.0/PureVoice-v0.1.0.zip) sürüm dosyasını indirin. Tam kaynak kodu, testler ve kurulum dosyaları bu pakettedir; GitHub’ın otomatik Source code ZIP’i yerine bu dosyayı seçin.
 2. ZIP'i ayrı bir klasöre çıkarın. İçindeki `extension` klasöründe `manifest.json` olmalıdır.
 3. Chrome adres çubuğunda `chrome://extensions` sayfasını açın.
 4. Sağ üstten **Geliştirici modu**nu açın.
@@ -50,7 +50,7 @@ Mikrofon, kamera, sayfa içerikleri, tarayıcı geçmişi ve kullanıcı hesapla
 npm test
 ```
 
-Node.js 20+ yeterlidir; npm paketi kurmaya gerek yoktur. Birim testler FFT doğruluğunu, işlem gecikmesini, mono/stereo davranışını, bastırmayı, ayarları, başlatma/durdurma iş akışını ve hata halinde kaynak temizliğini test eder. API testleri Chrome taklit nesneleri kullanır; gerçek Chrome/YouTube uçtan uca testi henüz yapılmamıştır.
+Komutları tam kaynak ZIP’ini çıkardığınız PureVoice klasöründe çalıştırın. Node.js 20+ yeterlidir; npm paketi kurmaya gerek yoktur. Birim testler FFT doğruluğunu, işlem gecikmesini, mono/stereo davranışını, bastırmayı, ayarları, başlatma/durdurma iş akışını ve hata halinde kaynak temizliğini test eder. API testleri Chrome taklit nesneleri kullanır; gerçek Chrome/YouTube uçtan uca testi henüz yapılmamıştır.
 
 | Deneysel sentetik sinyal | Ölçüm (v0.1.0, max. filtre) |
 | --- | ---: |
@@ -83,10 +83,10 @@ PureVoice is a free, open-source audio-focus extension for Chrome 116+. It proce
 
 **Experimental:** v0.1.0 is not an AI vocal separator. Instruments in the stereo center and mono recordings may remain, and some vocals may be attenuated. It cannot guarantee instrumental-free playback.
 
-**Install:** Download and extract this repository; open `chrome://extensions`, enable Developer mode, and click **Load unpacked**. Pick the `extension` directory containing `manifest.json`. Pin the extension, play an authorized audio source in a normal web tab, then open the popup and select **Start voice focus**. Use the strength slider and profile for adjustment, and **Restore original audio** to stop capture completely. The active tab stream can continue across navigations until stopped or the tab closes.
+**Install:** Download and extract the [complete source and installation ZIP](https://github.com/mmehmetaliyavuz/PureVoice/releases/download/v0.1.0/PureVoice-v0.1.0.zip) from Releases (not the automatically generated archive); open `chrome://extensions`, enable Developer mode, and click **Load unpacked**. Pick the `extension` directory containing `manifest.json`. Pin the extension, play an authorized audio source in a normal web tab, then open the popup and select **Start voice focus**. Use the strength slider and profile for adjustment, and **Restore original audio** to stop capture completely. The active tab stream can continue across navigations until stopped or the tab closes.
 
 Only local preferences are stored. There is no remote service and there are no runtime dependencies. See [PRIVACY.md](PRIVACY.md).
 
-**Develop:** Run `npm test` using Node.js 20+. The current tests use synthetic signals and mock Chrome APIs; real Chrome/YouTube integration testing is still pending. The roadmap includes evaluation of suitably licensed, offline AI source-separation models, but no model is shipped in this release.
+**Develop:** Extract the complete source ZIP first, then run `npm test` using Node.js 20+. The current tests use synthetic signals and mock Chrome APIs; real Chrome/YouTube integration testing is still pending. The roadmap includes evaluation of suitably licensed, offline AI source-separation models, but no model is shipped in this release.
 
 Licensed under MIT. Contributions and bug reports welcome.
