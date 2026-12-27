@@ -1,0 +1,7 @@
+# PureVoice Privacy / Gizlilik
+
+Version 0.1.0
+
+PureVoice has no server component, telemetry, advertising, account system, network fetches or third-party runtime dependencies. It only starts capturing a user-selected browser tab after the user uses the extension's start control. It runs a stereo/frequency filter in local volatile memory and routes the signal back to the browser audio output. It does not record, retain, export or transmit the signal. Capture stops when the user clicks Restore original audio or the stream ends; capture may persist across navigation in the selected tab. Only language, filter mode and strength preferences are stored in Chrome local extension storage. These preferences can be removed by uninstalling the extension. There is no microphone or camera capture and no page content scraping.
+
+PureVoice hiçbir sunucu, telemetri, reklam, üyelik, ağ isteği veya harici çalışma bağımlılığı içermez. Ses yakalama, kullanıcı eklentinin başlatma düğmesini kullandığında seçtiği sekme için başlar. Ses yalnızca geçici bellek içinde işlenir ve hoparlöre yönlendirilir; kaydedilmez, saklanmaz, dışa aktarılmaz veya iletilmez. Kullanıcı orijinal sese döndüğünde veya akış sona erdiğinde yakalama durur; seçili sekmede gezinme sırasında yakalama sürebilir. Dil, filtre modu ve bastırma seviyesi dışında veri saklanmaz. Bu ayarlar eklenti kaldırılarak silinebilir. Mikrofon ve kamera kullanılmaz, sayfa içeriği toplanmaz.
